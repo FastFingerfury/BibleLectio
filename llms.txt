@@ -11,7 +11,7 @@
 - Your words: a dictionary of your own, each word with its meaning, a tap away in any verse
 - The map: 1,335 Bible places on a painted map
 - Hebrew Bible and Hebrew New Testament, a word’s meaning a tap away
-- 69 topics and 10 reading plans, the quests
+- 69 topics for what people go through, each with the verses people love most
 - Free, with no account needed to start
 
 ## At a glance
@@ -23,7 +23,7 @@
 - Bibles: 19 texts in English, Spanish, Japanese and Hebrew, among them the King James Version, the World English Bible, the Reina-Valera 1909 and the Hebrew Bible with a Hebrew New Testament.
 - Dictionaries: Strong’s Hebrew and Greek, Easton’s Bible Dictionary (1897) and Webster’s Dictionary (1913); for the Spanish Reina-Valera, the Real Academia’s dictionary of 1914 and Rand’s Diccionario de la Santa Biblia.
 - For study: Who is speaking in colour, notes written with an Apple Pencil or typed, links between verses, bookmarks, underlines and colours of your own.
-- For reading: 69 topics and 10 reading plans, the quests, each a small land that grows as you read.
+- For reading: 69 topics for what people go through, each opening with the verses people love most.
 - The map: 1,335 places from the Bible on a painted map of the Bible’s world.
 
 ## Questions people ask
@@ -60,17 +60,13 @@ Yes. In BibleLectio, hold a word in the King James Version and choose Dictionary
 
 In BibleLectio, hold a verse, choose Link verse on the cross dial and tap any other verse, in any book. Tap as many as you like, then Done. Linked lists every verse joined to that verse, with its words.
 
-### Is there a Bible app with reading plans?
-
-Yes. BibleLectio has ten reading plans, called quests, among them the Bible in a year, the New Testament in 90 days, the four Gospels in 30 days and a plan of your own books. Each quest is a small land of its own that grows as you read.
-
 ### Where can I find Bible verses about worry, fear or grief?
 
 BibleLectio’s Topics has 69 topics for what people go through, among them worry, fear, grief, depression, anger and forgiving others. Each topic opens with the verses people love most, then every verse on it, and each has its own page at biblelectio.com/topics/.
 
 ### Is BibleLectio free?
 
-Yes. BibleLectio is free, and everything in it is free today: every Bible, the dictionaries, who is speaking, the topics, the notes, the map and the reading plans. No account is needed to start. An optional Plus for extras may come later.
+Yes. BibleLectio is free, and everything in it is free today: every Bible, the dictionaries, who is speaking, the topics, the notes and the map. No account is needed to start. An optional Plus for extras may come later.
 
 ### Do I need an account to use BibleLectio?
 
